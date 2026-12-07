@@ -1,1 +1,25 @@
-<p>city-component works!</p>
+<h2 class="text-center mb-4">Települések</h2>
+<div class="mx-auto table-container">
+    <table class="table table-striped table-bordered table-hover">
+        <thead>
+            <tr>
+            <th>Név</th>
+            <th>Megye</th>
+            <th>Terület (km²)</th>
+            <th>Népesség (fő)</th>
+            <th>Népsűrűség (fő/km²)</th>
+            </tr>
+        </thead>
+        <tbody>
+            @for (city of cities; track city.name) {
+            <tr>
+                <td>{{ city.name }}</td>
+                <td>{{ city.county }}</td>
+                <td>{{ city.area }}</td>
+                <td>{{ city.population }}</td>
+                <td>{{ city.density }}</td>
+            </tr>
+            }
+        </tbody>
+    </table>
+</div>
